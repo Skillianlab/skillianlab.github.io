@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light only">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practical File — SkillianLab | CBSE Class 10 AI 417</title>
+<meta name="description" content="All 15 programs for the CBSE Class 10 Artificial Intelligence practical file (417). Aim, code, expected output, viva questions and marking notes for every entry. Free.">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light only;
+
+  --navy:#1B2A4A; --blue:#3972D7; --sky:#7BA7E8; --orange:#F5A623;
+  --warm:#FAFAF7; --slate:#5C6B7A; --tint:#EDF3FC; --line:#E2E8F0;
+  --green:#3DAA6E; --amber:#F0B429; --red:#E2544A;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;background:var(--warm);color:var(--navy);
+  line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* header */
+header{background:var(--navy);position:sticky;top:0;z-index:50}
+.bar{display:flex;align-items:center;gap:13px;padding:13px 0}
+.mark{width:40px;height:40px;flex:none;display:block}
+.mark img{width:40px;height:40px;display:block;border-radius:9px}
+.bname{color:#fff;font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase}
+.bsub{color:var(--sky);font-size:11px;display:block;font-weight:400;letter-spacing:.02em}
+.nav a.yt{background:var(--orange);color:#20160A;text-decoration:none;font-size:13.5px;
+  font-weight:700;padding:9px 16px;border-radius:8px;transition:.18s;white-space:nowrap;
+  display:flex;align-items:center;gap:7px}
+.nav a.yt:hover{background:#FFB93D;transform:translateY(-1px)}
+.nav a.yt svg{width:15px;height:15px;fill:currentColor;flex:none}
+
+/* hero */
+.hero{background:var(--navy);padding:10px 0 38px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;top:-70px;width:300px;height:300px;
+  border-radius:50%;background:#24385E;opacity:.55}
+.hero .wrap{position:relative;z-index:2;display:flex;align-items:center;gap:36px}
+.hcopy{flex:1;min-width:0}
+.kicker{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px}
+.pill{background:var(--orange);color:#20160A;font-size:12px;font-weight:700;letter-spacing:.1em;
+  padding:5px 11px;border-radius:5px}
+.kicker b{color:#fff;font-size:clamp(17px,4.2vw,24px);font-weight:700;letter-spacing:.16em}
+h1{color:#fff;font-size:clamp(28px,6vw,46px);font-weight:700;line-height:1.12;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--sky)}
+.lede{color:#C3D2E8;font-size:clamp(14px,2.4vw,16.5px);margin-top:14px;max-width:52ch;font-weight:300}
+.count{display:inline-flex;align-items:center;gap:10px;margin-top:20px;background:rgba(226,84,74,.14);
+  border:1px solid rgba(226,84,74,.4);border-radius:9px;padding:9px 15px}
+.count .dot{width:8px;height:8px;border-radius:50%;background:#FF7A6E;flex:none;
+  animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.count span{color:#FFC7C1;font-size:13px;font-weight:400}
+.count strong{color:#fff;font-weight:700}
+
+/* marks card */
+.hcard{flex:none;width:262px;transform:rotate(-3deg);
+  filter:drop-shadow(0 18px 34px rgba(0,0,0,.42))}
+.hcard svg{width:100%;height:auto;display:block;border-radius:10px}
+@media(max-width:900px){.hcard{width:206px;margin-right:-26px}}
+@media(max-width:700px){
+  .hero{padding-bottom:34px}
+  .hero .wrap{flex-direction:column;align-items:flex-start;gap:24px}
+  .hcard{width:172px;align-self:center;margin:0;transform:rotate(-2.5deg)}
+  .count{margin-top:16px}
+}
+
+/* DOWNLOAD FIRST — the critical block */
+.first{margin:24px 0 4px}
+.first .hd{display:flex;align-items:center;gap:11px;margin-bottom:14px}
+.first .hd .n{background:var(--red);color:#fff;color:#fff;font-size:11px;font-weight:700;letter-spacing:.1em;
+  padding:5px 11px;border-radius:5px;flex:none}
+.first .hd h2{font-size:clamp(16px,3.4vw,21px);font-weight:700;line-height:1.25;color:var(--navy)}
+.first .hd p{color:var(--slate);font-size:13px;font-weight:300;margin-left:auto;text-align:right}
+@media(max-width:760px){.first .hd{flex-wrap:wrap}.first .hd p{margin-left:0;text-align:left;width:100%}}
+.fgrid{display:grid;gap:12px}
+@media(min-width:720px){.fgrid{grid-template-columns:1fr 1fr 1fr}}
+.file{display:flex;gap:14px;align-items:center;background:#fff;border:2px solid var(--amber);
+  border-radius:10px;padding:16px;text-decoration:none;color:inherit;transition:.16s}
+.file:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(27,42,74,.10)}
+.file.all{border-color:var(--blue);background:var(--tint)}
+.fic{width:40px;height:40px;border-radius:9px;background:#FEF6E4;display:grid;place-items:center;flex:none}
+.file.all .fic{background:#DCE8FB}
+.fic svg{width:20px;height:20px;stroke:#B07C0A;fill:none;stroke-width:2.2}
+.file.all .fic svg{stroke:var(--blue)}
+.fbody{flex:1;min-width:0;display:block}
+.fname{display:block;font-size:14px;font-weight:700;font-family:ui-monospace,Menlo,Consolas,monospace;
+  word-break:break-all}
+.fuse{display:block;font-size:11.5px;color:var(--slate);font-weight:300;margin-top:3px}
+.file .dl{flex:none;width:22px;height:22px;display:grid;place-items:center}
+.file .dl svg{width:15px;height:15px;stroke:var(--blue);fill:none;stroke-width:2.2}
+
+/* sticky tools */
+.sticky{position:sticky;top:var(--hh,66px);z-index:40;background:rgba(250,250,247,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 0 13px;margin-top:26px}
+.tools{display:flex;flex-direction:column;gap:10px}
+.trow{display:flex;align-items:center;gap:14px}
+.search{position:relative;flex:1;min-width:0;max-width:460px}
+.search input{width:100%;padding:11px 16px 11px 40px;border-radius:9px;border:1px solid var(--line);
+  background:#fff;color:var(--navy);font-family:inherit;font-size:15px}
+.search input::placeholder{color:#94A3B4}
+.search input:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:transparent}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:15px;height:15px;
+  pointer-events:none;stroke:#94A3B4;fill:none;stroke-width:2}
+.tip{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--slate);
+  font-weight:300;white-space:nowrap;margin-left:auto;flex:none}
+.tip svg{width:15px;height:15px;stroke:var(--blue);fill:none;stroke-width:2.2;flex:none}
+.tip b{color:var(--navy);font-weight:600}
+@media(max-width:900px){.tip{display:none}}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:1px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:#fff;border-radius:20px;padding:7px 14px;
+  font-family:inherit;font-size:12.5px;font-weight:500;color:var(--slate);cursor:pointer;
+  transition:.15s;white-space:nowrap;line-height:1.2;display:inline-flex;align-items:center;gap:7px}
+.chip:hover{border-color:var(--sky);color:var(--navy)}
+.chip .n{font-size:11px;font-weight:700;color:#9AA5B4}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip[aria-pressed="true"] .n{color:var(--sky)}
+.chip.hi[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:#3A2B05}
+.chip.hi[aria-pressed="true"] .n{color:#7A5405}
+@media(max-width:900px){.chips{margin:0 -20px;padding:0 20px 1px}}
+
+/* programs */
+main{padding:34px 0 10px}
+.grid{display:grid;gap:12px}
+@media(min-width:680px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1180px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.prog{display:flex;gap:13px;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-left:4px solid var(--blue);border-radius:8px;padding:15px 16px;text-decoration:none;
+  color:inherit;transition:transform .16s ease,box-shadow .16s ease}
+.prog:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(27,42,74,.10)}
+.prog:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.prog.dep{border-left-color:var(--amber)}
+.pn{width:30px;height:30px;border-radius:7px;background:var(--tint);color:var(--blue);
+  font-size:13px;font-weight:700;display:grid;place-items:center;flex:none}
+.prog.dep .pn{background:#FEF6E4;color:#B07C0A}
+.pbody{flex:1;min-width:0;display:block}
+.ptitle{display:block;font-size:14.5px;font-weight:600;line-height:1.35}
+.pmeta{display:block;font-size:11.5px;color:var(--slate);margin-top:4px;font-weight:300}
+.tag{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.07em;padding:2.5px 7px;
+  border-radius:4px;margin-top:8px;margin-right:6px}
+.t-csv{background:#FEF6E4;color:#8A5A05}
+.t-img{background:#FEF6E4;color:#8A5A05}
+.t-ws{background:var(--tint);color:#2A55A3}
+.pdl{flex:none;align-self:center;width:26px;height:26px;display:grid;place-items:center}
+.pdl svg{width:15px;height:15px;stroke:var(--blue);fill:none;stroke-width:2.2}
+.empty{padding:40px 4px;color:var(--slate);font-size:14px;font-weight:300}
+
+/* course */
+.course{background:var(--navy);border-radius:12px;padding:clamp(26px,5vw,40px);margin:30px 0 50px;
+  position:relative;overflow:hidden}
+.course::after{content:"";position:absolute;right:-60px;bottom:-80px;width:230px;height:230px;
+  border-radius:50%;background:#24385E;opacity:.5}
+.course>*{position:relative;z-index:2}
+.eyebrow{color:var(--orange);font-size:11px;font-weight:700;letter-spacing:.22em;margin-bottom:12px}
+.course h2{color:#fff;font-size:clamp(20px,4vw,28px);font-weight:700;line-height:1.2;max-width:22ch}
+.course p{color:#C3D2E8;font-size:14.5px;margin-top:14px;max-width:50ch;font-weight:300}
+.clist{list-style:none;margin:20px 0 0;display:grid;gap:9px}
+@media(min-width:640px){.clist{grid-template-columns:1fr 1fr}}
+.clist li{color:#DCE6F4;font-size:13.5px;display:flex;gap:9px;align-items:flex-start;font-weight:300}
+.clist svg{width:15px;height:15px;flex:none;margin-top:3px;stroke:var(--sky);fill:none;stroke-width:2.4}
+.cta{display:inline-block;margin-top:24px;background:var(--orange);color:#20160A;font-weight:700;
+  font-size:14.5px;padding:13px 26px;border-radius:8px;text-decoration:none;transition:.18s}
+.cta:hover{background:#FFB93D;transform:translateY(-1px)}
+.alt{display:block;margin-top:16px;color:var(--sky);font-size:13.5px;text-decoration:none;font-weight:400}
+.alt:hover{color:#fff;text-decoration:underline}
+
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color:var(--slate);font-weight:300}
+footer a{color:var(--blue);text-decoration:none}
+footer a:hover{text-decoration:underline}
+@media(max-width:520px){.bsub{display:none}.bname{font-size:14px}}
+
+
+/* ---- page nav ---- */
+.nav{margin-left:auto;display:flex;align-items:center;gap:8px}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 14px;border-radius:8px;
+  transition:.18s;white-space:nowrap;display:inline-flex;align-items:center;gap:7px;flex:none}
+.nav a svg{width:15px;height:15px;flex:none}
+.nav a.notes{background:var(--green);color:#fff}
+.nav a.notes:hover{background:#33955D;transform:translateY(-1px)}
+.nav a.prac{background:var(--green);color:#fff}
+.nav a.prac:hover{background:#33955D;transform:translateY(-1px)}
+.nav a.quiz{background:var(--orange);color:#20160A}
+.nav a.quiz:hover{background:#FFB93D;transform:translateY(-1px)}
+.nav a.yt{background:#FF0000;color:#fff}
+.nav a.yt:hover{background:#E60000;transform:translateY(-1px)}
+.nav a.yt svg{fill:currentColor}
+@media(max-width:900px){
+  .bar{flex-wrap:wrap;padding-bottom:0}
+  .nav{margin-left:auto;width:100%;order:3;overflow-x:auto;scrollbar-width:none;
+    padding:0 0 12px;margin-top:11px;gap:7px}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{font-size:12.5px;padding:9px 13px}
+}
+
+/* ---- stop in-app browsers force-inverting the page ---- */
+html{background:#FAFAF7}
+body{background:#FAFAF7}
+@media (prefers-color-scheme: dark){
+  html,body{background:#FAFAF7 !important;color:#1B2A4A !important}
+  .sticky{background:#FAFAF7 !important}
+  main,.wrap,.grid,.first{background:transparent !important}
+  .prog,.note,.file,.chip,.search input{background:#fff !important;color:#1B2A4A !important}
+  .prog.dep{background:#fff !important}
+  .file.all{background:#EDF3FC !important}
+  .first .hd h2,.ptitle,.ntitle,.fname{color:#1B2A4A !important}
+  .uhead{background:#1B2A4A !important}
+  .utitle{color:#fff !important}
+  .unum{color:#F5A623 !important}
+  .uhours{color:#7BA7E8 !important}
+  .hero,.course,header{background:#1B2A4A !important}
+  .hero h1,.course h2{color:#fff !important}
+  .lede,.course p{color:#C3D2E8 !important}
+  .pmeta,.nmeta,.fuse,.tip,.empty,.first .hd p{color:#5C6B7A !important}
+  .chip[aria-pressed="true"]{background:#1B2A4A !important;color:#fff !important}
+  .chip.hi[aria-pressed="true"]{background:#F0B429 !important;color:#3A2B05 !important}
+  .nav a.notes,.nav a.prac{background:#3DAA6E !important;color:#fff !important}
+  .nav a.quiz{background:#F5A623 !important;color:#20160A !important}
+  .nav a.yt{background:#FF0000 !important;color:#fff !important}
+  footer{color:#5C6B7A !important}
+}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="mark" aria-hidden="true"><img src="data:image/png;base64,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" alt=""></div>
+    <div>
+      <span class="bname">SkillianLab</span>
+      <span class="bsub">CBSE Class 10 Artificial Intelligence</span>
+    </div>
+    <nav class="nav">
+      <a class="notes" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5"/></svg><span>Notes</span></a>
+      <a class="quiz" href="../quiz/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.2a2.8 2.8 0 015.4 1c0 1.9-2.6 2.3-2.6 4"/><circle cx="12" cy="17.2" r="1.05" fill="currentColor" stroke="none"/></svg><span>Quizzes</span></a>
+      <a class="yt" href="#" data-link="youtube"><svg viewBox="0 0 24 24"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5a3 3 0 0 0-2.1 2.1C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.4V8.6l6 3.4-6 3.4z"/></svg><span>YouTube</span></a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hcopy">
+      <div class="kicker"><span class="pill">FREE</span><b>PRACTICAL FILE</b></div>
+      <h1>All 15 programs.<br><em>Ready to print.</em></h1>
+      <p class="lede">The complete CBSE practical file for Class 10 AI. Print it, run the code, write your own observation, and submit.</p>
+      <div class="count"><span class="dot"></span>
+        <span>CBSE Class 10 boards in <strong id="days">&mdash;</strong></span></div>
+    </div>
+    <div class="hcard" aria-hidden="true">
+      <svg viewBox="0 0 270 400" xmlns="http://www.w3.org/2000/svg">
+        <rect width="270" height="400" rx="10" fill="#FAFAF7"/>
+        <rect width="270" height="58" rx="10" fill="#1B2A4A"/>
+        <rect y="34" width="270" height="24" fill="#1B2A4A"/>
+        <rect x="16" y="14" width="12" height="12" rx="3" fill="#3972D7"/>
+        <text x="34" y="24" font-family="Poppins" font-size="6.6" font-weight="700" letter-spacing="1" fill="#FFFFFF">SKILLIANLAB · PRACTICAL FILE</text>
+        <text x="254" y="24" font-family="Poppins" font-size="6.4" font-weight="700" letter-spacing=".6" fill="#F5A623" text-anchor="end">PROGRAM 13</text>
+        <text x="16" y="47" font-family="Poppins" font-size="13" font-weight="700" fill="#FFFFFF">Build a Smart Sorter</text>
+
+        <text x="16" y="76" font-family="Poppins" font-size="6.8" font-weight="700" letter-spacing=".8" fill="#3972D7">1 · AIM</text>
+        <rect x="16" y="81" width="196" height="4" rx="2" fill="#C6D0DC"/>
+        <rect x="16" y="89" width="150" height="4" rx="2" fill="#C6D0DC"/>
+
+        <text x="16" y="110" font-family="Poppins" font-size="6.8" font-weight="700" letter-spacing=".8" fill="#3972D7">3 · THEORY</text>
+        <rect x="16" y="115" width="238" height="26" rx="4" fill="#EDF3FC"/>
+        <rect x="16" y="115" width="2.6" height="26" fill="#3972D7"/>
+        <rect x="26" y="122" width="60" height="4" rx="2" fill="#8FA6C4"/>
+        <rect x="100" y="122" width="140" height="4" rx="2" fill="#B8C6D8"/>
+        <rect x="26" y="131" width="60" height="4" rx="2" fill="#8FA6C4"/>
+        <rect x="100" y="131" width="118" height="4" rx="2" fill="#B8C6D8"/>
+
+        <text x="16" y="160" font-family="Poppins" font-size="6.8" font-weight="700" letter-spacing=".8" fill="#3972D7">4 · PROGRAM</text>
+        <rect x="16" y="165" width="238" height="52" rx="4" fill="#16233D"/>
+        <rect x="26" y="174" width="52" height="3.6" rx="1.8" fill="#7BA7E8"/>
+        <rect x="82" y="174" width="76" height="3.6" rx="1.8" fill="#5C7694"/>
+        <rect x="26" y="184" width="96" height="3.6" rx="1.8" fill="#3DAA6E"/>
+        <rect x="34" y="194" width="120" height="3.6" rx="1.8" fill="#5C7694"/>
+        <rect x="34" y="204" width="84" height="3.6" rx="1.8" fill="#F5A623"/>
+
+        <text x="16" y="236" font-family="Poppins" font-size="6.8" font-weight="700" letter-spacing=".8" fill="#3972D7">5 · EXPECTED OUTPUT</text>
+        <rect x="16" y="241" width="238" height="24" rx="4" fill="#FFFFFF" stroke="#DDE4EC"/>
+        <rect x="26" y="249" width="110" height="3.6" rx="1.8" fill="#C6D0DC"/>
+        <rect x="26" y="257" width="150" height="3.6" rx="1.8" fill="#C6D0DC"/>
+
+        <text x="16" y="284" font-family="Poppins" font-size="6.8" font-weight="700" letter-spacing=".8" fill="#3972D7">7 · VIVA QUESTIONS</text>
+        <rect x="16" y="289" width="238" height="22" rx="4" fill="#FFF8F0"/>
+        <rect x="16" y="289" width="2.6" height="22" fill="#F0997B"/>
+        <rect x="26" y="295" width="128" height="3.6" rx="1.8" fill="#D8B6A4"/>
+        <rect x="26" y="303" width="96" height="3.6" rx="1.8" fill="#D8B6A4"/>
+
+        <text x="16" y="330" font-family="Poppins" font-size="6.8" font-weight="700" letter-spacing=".8" fill="#3972D7">8 · HOW THIS IS MARKED</text>
+        <rect x="16" y="335" width="114" height="20" rx="4" fill="#E9F7EF"/>
+        <text x="73" y="348" font-family="Poppins" font-size="6.4" font-weight="700" fill="#1E7A47" text-anchor="middle" letter-spacing=".4">FULL MARKS</text>
+        <rect x="140" y="335" width="114" height="20" rx="4" fill="#FCEBEA"/>
+        <text x="197" y="348" font-family="Poppins" font-size="6.4" font-weight="700" fill="#B03A31" text-anchor="middle" letter-spacing=".4">LOSES MARKS</text>
+
+        <rect y="372" width="270" height="28" fill="#1B2A4A"/>
+        <rect y="362" width="270" height="14" fill="#1B2A4A"/>
+        <text x="16" y="390" font-family="Poppins" font-size="6.6" font-weight="700" fill="#3972D7">SkillianLab</text>
+        <text x="254" y="390" font-family="Poppins" font-size="6.2" fill="#7B8CA8" text-anchor="end">Program 13 of 15</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="wrap first">
+  <div class="hd">
+    <span class="n">NOTE</span>
+    <h2>Download these two files first</h2>
+    <p>Four programs will not run without them</p>
+  </div>
+  <div class="fgrid">
+    <a class="file" href="data/students.csv" download>
+      <span class="fic"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg></span>
+      <span class="fbody"><span class="fname">students.csv</span>
+        <span class="fuse">Needed for Programs 7 and 8</span></span>
+      <span class="dl"><svg viewBox="0 0 24 24"><path d="M12 3v13m0 0l-5-5m5 5l5-5M4 21h16"/></svg></span>
+    </a>
+    <a class="file" href="data/sample_image.jpg" download>
+      <span class="fic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="M21 16l-5-5-6 6-3-3-4 4"/></svg></span>
+      <span class="fbody"><span class="fname">sample_image.jpg</span>
+        <span class="fuse">Needed for Programs 9 and 10</span></span>
+      <span class="dl"><svg viewBox="0 0 24 24"><path d="M12 3v13m0 0l-5-5m5 5l5-5M4 21h16"/></svg></span>
+    </a>
+    <a class="file all" href="SkillianLab_Practical_File_15_Programs.zip" download>
+      <span class="fic"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h5l2 2h7a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></span>
+      <span class="fbody"><span class="fname">Everything, in one zip</span>
+        <span class="fuse">All 15 entries, both data files, all worksheets</span></span>
+      <span class="dl"><svg viewBox="0 0 24 24"><path d="M12 3v13m0 0l-5-5m5 5l5-5M4 21h16"/></svg></span>
+    </a>
+  </div>
+</div>
+
+<div class="sticky">
+  <div class="wrap tools">
+    <div class="trow">
+      <div class="search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search a program…" aria-label="Search programs">
+      </div>
+      <p class="tip">
+        <svg viewBox="0 0 24 24"><path d="M12 3v13m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+        <b>Print each entry.</b> Write your own observation by hand.
+      </p>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter programs"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div id="list"></div>
+  <p class="empty" id="empty" hidden>Nothing matches that. Try a shorter word — “list”, “csv”, “image” — or switch back to All programs.</p>
+
+  <section class="course">
+    <div class="eyebrow">FULL COURSE</div>
+    <h2>Stuck on a program, or want the concept explained properly?</h2>
+    <p>The practical file is free and always will be. If you want the topic taught in depth, questions to practise on, and someone to answer when you are stuck, that is what the Udemy course is for.</p>
+    <ul class="clist">
+      <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Ask your doubts and get them answered</li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>CBSE-level practice questions with full solutions</li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Every lab, step by step, for hands-on practice</li>
+    </ul>
+    <a class="cta" href="#" data-link="udemy">See the full course</a>
+    <a class="alt" href="#" data-link="youtube">Or watch the free video lessons on YouTube →</a>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>SkillianLab — CBSE Class 10 Artificial Intelligence, Subject Code 417.
+     <a href="../">Free notes</a> ·
+     <a href="#" data-link="youtube">YouTube</a> ·
+     <a href="#" data-link="contact">Contact</a></p>
+</footer>
+
+<script>
+/* ===================================================================
+   EDIT HERE. Put your real links in LINKS, and update BOARDS each year.
+   =================================================================== */
+const LINKS = {
+  youtube: "https://youtube.com/@SkillianlabAI",
+  udemy:   "https://www.udemy.com/",
+  contact: "mailto:hello@skillianlab.com"
+};
+const BOARDS = "2028-02-15";
+
+/* dep: "csv" | "img" | "ws" | null */
+const PROGRAMS = [
+ {n:1,  t:"Creating and Accessing a List",      u:"Unit 7 · Advance Python",  f:"Practical_File_Program_01_Python_Lists.pdf"},
+ {n:2,  t:"Modifying a List",                   u:"Unit 7 · Advance Python",  f:"Practical_File_Program_02_Modifying_List.pdf"},
+ {n:3,  t:"Looping Through a List",             u:"Unit 7 · Advance Python",  f:"Practical_File_Program_03_Looping_List.pdf"},
+ {n:4,  t:"Mean, Median and Mode using NumPy",  u:"Unit 4 · Statistical Data",f:"Practical_File_Program_04_Mean_Median_Mode.pdf"},
+ {n:5,  t:"Plotting a Line Chart",              u:"Unit 4 · Statistical Data",f:"Practical_File_Program_05_Line_Chart.pdf"},
+ {n:6,  t:"Plotting a Scatter Chart",           u:"Unit 4 · Statistical Data",f:"Practical_File_Program_06_Scatter_Chart.pdf"},
+ {n:7,  t:"Reading a CSV File",                 u:"Unit 4 · Statistical Data",f:"Practical_File_Program_07_Reading_CSV.pdf",     dep:"csv"},
+ {n:8,  t:"Getting Information from a CSV",     u:"Unit 4 · Statistical Data",f:"Practical_File_Program_08_CSV_Information.pdf", dep:"csv"},
+ {n:9,  t:"Displaying an Image",                u:"Unit 5 · Computer Vision", f:"Practical_File_Program_09_Display_Image.pdf",   dep:"img"},
+ {n:10, t:"Finding the Shape of an Image",      u:"Unit 5 · Computer Vision", f:"Practical_File_Program_10_Image_Shape.pdf",     dep:"img"},
+ {n:11, t:"Text Processing",                    u:"Unit 6 · NLP",             f:"Practical_File_Program_11_Text_Processing.pdf"},
+ {n:12, t:"Bag of Words",                       u:"Unit 6 · NLP",             f:"Practical_File_Program_12_Bag_of_Words.pdf"},
+ {n:13, t:"Build a Smart Sorter",               u:"Unit 5 · Computer Vision", f:"Practical_File_Program_13_Smart_Sorter.pdf",    dep:"ws", ws:"worksheets/Activity_Smart_Sorter.docx"},
+ {n:14, t:"Convolution by Hand",                u:"Unit 5 · Computer Vision", f:"Practical_File_Program_14_Convolution.pdf",     dep:"ws", ws:"worksheets/Activity_Convolution_by_Hand.docx"},
+ {n:15, t:"Play with Chatbots",                 u:"Unit 6 · NLP",             f:"Practical_File_Program_15_Chatbots.pdf",        dep:"ws", ws:"worksheets/Activity_Play_with_Chatbots.docx"},
+];
+
+document.querySelectorAll("[data-link]").forEach(a=>{
+  const k=a.dataset.link; if(LINKS[k]) a.href=LINKS[k];
+  if(k!=="contact"){a.target="_blank";a.rel="noopener";}
+});
+
+const TAGS={
+  csv:["NEEDS students.csv","t-csv"],
+  img:["NEEDS sample_image.jpg","t-img"],
+  ws :["WORKSHEET INCLUDED","t-ws"]
+};
+const ARROW='<svg viewBox="0 0 24 24"><path d="M12 3v13m0 0l-5-5m5 5l5-5M4 21h16"/></svg>';
+const host=document.getElementById("list");
+
+/* index card first */
+const idx=document.createElement("a");
+idx.className="prog"; idx.href="Practical_File_00_Index.pdf"; idx.setAttribute("download","");
+idx.innerHTML=`<span class="pn">★</span>
+  <span class="pbody"><span class="ptitle">Cover page and index</span>
+  <span class="pmeta">Print this first · fill in the dates as you go</span></span>
+  <span class="pdl">${ARROW}</span>`;
+idx.dataset.search="index cover page"; idx.dataset.dep="";
+const gridTop=document.createElement("div");
+gridTop.className="grid"; gridTop.style.marginBottom="12px"; gridTop.appendChild(idx);
+host.appendChild(gridTop);
+
+const grid=document.createElement("div"); grid.className="grid"; host.appendChild(grid);
+
+PROGRAMS.forEach(p=>{
+  const el=document.createElement("a");
+  el.className="prog"+(p.dep?" dep":"");
+  el.href="entries/"+p.f; el.setAttribute("download","");
+  let tags = p.dep ? `<span class="tag ${TAGS[p.dep][1]}">${TAGS[p.dep][0]}</span>` : "";
+  el.innerHTML=`<span class="pn">${p.n}</span>
+    <span class="pbody">
+      <span class="ptitle">${p.t}</span>
+      <span class="pmeta">${p.u}</span>
+      ${tags}
+    </span>
+    <span class="pdl">${ARROW}</span>`;
+  el.dataset.search=(p.n+" "+p.t+" "+p.u+" "+(p.dep||"")).toLowerCase();
+  el.dataset.dep=p.dep||"";
+  grid.appendChild(el);
+});
+
+/* filters */
+const q=document.getElementById("q"), empty=document.getElementById("empty"),
+      chipbox=document.getElementById("chips");
+let active="all";
+const FILTERS=[
+  {k:"all",  label:"All 15 programs",  hi:false, test:n=>n.dataset.search!=="index cover page"},
+  {k:"dep",  label:"Needs a data file",hi:true,  test:n=>["csv","img"].includes(n.dataset.dep)},
+  {k:"ws",   label:"Worksheet included",hi:false,test:n=>n.dataset.dep==="ws"},
+  {k:"code", label:"Just code",        hi:false, test:n=>n.dataset.dep===""&&n.dataset.search!=="index cover page"},
+];
+const allP=[...document.querySelectorAll(".prog")];
+const shown=FILTERS.filter(f=>allP.filter(f.test).length);
+shown.forEach(f=>{
+  const b=document.createElement("button");
+  b.className="chip"+(f.hi?" hi":""); b.type="button";
+  b.setAttribute("aria-pressed", f.k===active);
+  b.innerHTML=f.label+' <span class="n">'+allP.filter(f.test).length+'</span>';
+  b.onclick=()=>{ active=f.k;
+    [...chipbox.children].forEach((c,i)=>c.setAttribute("aria-pressed", shown[i].k===active));
+    apply(); };
+  chipbox.appendChild(b);
+});
+function apply(){
+  const v=q.value.trim().toLowerCase();
+  const f=FILTERS.find(x=>x.k===active);
+  let count=0;
+  allP.forEach(n=>{
+    const hit=(!v||n.dataset.search.includes(v)) && f.test(n);
+    n.style.display=hit?"":"none"; if(hit)count++;
+  });
+  gridTop.hidden = active!=="all" || !!v;
+  empty.hidden=count>0;
+}
+q.addEventListener("input",apply);
+
+/* countdown + sticky offset */
+(function(){
+  const el=document.getElementById("days"); if(!el) return;
+  const d=Math.ceil((new Date(BOARDS)-new Date())/86400000);
+  el.textContent = d>1 ? d.toLocaleString()+" days" : (d===1?"1 day":"progress");
+})();
+(function(){
+  const h=document.querySelector("header");
+  const set=()=>document.documentElement.style.setProperty("--hh", h.offsetHeight+"px");
+  set(); window.addEventListener("resize", set);
+})();
+</script>
+</body>
+</html>
